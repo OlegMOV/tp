@@ -1,0 +1,61 @@
+<!doctype html><html lang="uk"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Технології розроблення ПЗ ІС — 2026</title>
+<style>
+:root{--bg:#f6f5f1;--ink:#1c2321;--mut:#5d6762;--card:#fff;--line:#dcdad2;--acc:#1f5c4d;--acc2:#b4572a;--lec:#1f5c4d;--pr:#2f5d8a;--exam:#b4572a}
+@media(prefers-color-scheme:dark){:root{--bg:#151a18;--ink:#e8ebe9;--mut:#9aa6a0;--card:#1e2522;--line:#2e3834;--acc:#6fc2a9;--lec:#6fc2a9;--pr:#7fb0e0;--exam:#e59a6f}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,"Segoe UI",Roboto,sans-serif}
+header{padding:56px 24px 40px;max-width:1100px;margin:auto}
+.eyebrow{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--mut)}
+h1{font-size:clamp(28px,5vw,46px);line-height:1.1;margin:10px 0 14px;max-width:820px}
+.sub{color:var(--mut);max-width:720px}
+.facts{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.facts span{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:6px 14px;font-size:14px}
+main{max-width:1100px;margin:auto;padding:0 24px 64px}
+section{margin-top:36px}h2{font-size:18px;margin:0 0 16px;padding-bottom:8px;border-bottom:2px solid var(--line)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--c);border-radius:10px;padding:18px;display:flex;flex-direction:column}
+.lec{--c:var(--lec)}.pr{--c:var(--pr)}.exam{--c:var(--exam)}
+.top{display:flex;align-items:baseline;gap:10px}.num{font-size:28px;font-weight:700;color:var(--c)}.kind{font-size:13px;color:var(--mut)}
+h3{font-size:17px;line-height:1.3;margin:6px 0 10px}h4{font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--mut);margin:12px 0 4px}
+ul{margin:0;padding-left:18px;font-size:14.5px}li{margin:2px 0}
+.btn{margin-top:auto;align-self:flex-start;display:inline-block;margin-top:18px;padding:9px 16px;border-radius:8px;background:var(--c);color:#fff;text-decoration:none;font-weight:600;font-size:14px}
+.btn:hover{filter:brightness(1.12)}.btn:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+.dark-fix{}
+table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden;font-size:15px}
+th,td{padding:10px 14px;text-align:left;border-bottom:1px solid var(--line)}th{font-size:13px;color:var(--mut)}td.n{font-weight:700;text-align:right}
+.note{color:var(--mut);font-size:14px;margin-top:10px}
+footer{max-width:1100px;margin:auto;padding:0 24px 40px;color:var(--mut);font-size:13px}
+</style></head><body>
+<header><div class="eyebrow">Житомирський військовий інститут імені С.П. Корольова · Кафедра ІТ та кібербезпеки</div>
+<h1>Технології розроблення програмного забезпечення інформаційних систем</h1>
+<p class="sub">Робоча програма 2026 · ОК-8 · спеціальність F6 «Інформаційні системи і технології». Обирайте заняття, щоб відкрити його матеріали.</p>
+<div class="facts"><span>2 кредити ЄКТС (60 год)</span><span>1 семестр</span><span>10 занять</span><span>Залік</span><span>Наскрізний мініпроєкт</span></div></header>
+<main><section><h2>Змістовний модуль 1 · Основи розроблення ПЗ ІС: життєвий цикл, вимоги та проєктування</h2><div class="grid"><article class="card lec"><div class="top"><span class="num">01</span><span class="kind">Лекція 1/1 · 2 год ауд. + 4 год СР</span></div>
+<h3>Життєвий цикл програмного забезпечення та методології розроблення</h3><h4>Аудиторна робота</h4><ul><li>Порядок вивчення дисципліни. Академічна доброчесність</li><li>Поняття ІС, ПЗ ІС як об’єкт розроблення</li><li>Процеси та стадії життєвого циклу ПЗ (ISO/IEC/IEEE 12207)</li><li>Каскадна, V-подібна, інкрементна, ітеративна та спіральна моделі</li><li>Гнучкі методології (Scrum, Kanban) та DevOps</li></ul><h4>Самостійна робота</h4><ul><li>Порівняльна характеристика моделей ЖЦ</li><li>Scrum Guide: ролі, події та артефакти</li></ul>
+<a class="btn" href="cleaned/lesson_01.html">Відкрити матеріали заняття&nbsp;→</a></article><article class="card pr"><div class="top"><span class="num">02</span><span class="kind">Практичне 1/1 · 2 год ауд. + 4 год СР</span></div>
+<h3>Планування проєкту розроблення ІС та вибір моделі життєвого циклу</h3><h4>Аудиторна робота</h4><ul><li>Постановка задачі наскрізного мініпроєкту</li><li>Обґрунтування вибору моделі життєвого циклу</li><li>Product Backlog: користувацькі історії, MoSCoW</li><li>Планування спринтів, оцінювання (Planning Poker)</li></ul><h4>Самостійна робота</h4><ul><li>Доопрацювання backlog та плану ітерацій</li><li>Підготовка до лекції 1/2</li></ul>
+<a class="btn" href="cleaned/lesson_02.html">Відкрити матеріали заняття&nbsp;→</a></article><article class="card lec"><div class="top"><span class="num">03</span><span class="kind">Лекція 1/2 · 2 год ауд. + 4 год СР</span></div>
+<h3>Вимоги до ПЗ ІС. Моделювання та проєктування</h3><h4>Аудиторна робота</h4><ul><li>Класифікація вимог: бізнес-, користувацькі, функціональні, нефункціональні</li><li>Виявлення, аналіз і специфікування вимог (SRS)</li><li>UML: варіанти використання, діяльності, класів, послідовності</li><li>Архітектурні стилі: шаруватий, MVC, клієнт-сервер, мікросервіси</li><li>SOLID та шаблони проєктування</li></ul><h4>Самостійна робота</h4><ul><li>ISO/IEC/IEEE 29148</li><li>Модель якості ISO/IEC 25010</li><li>Шаблони GoF (огляд)</li></ul>
+<a class="btn" href="cleaned/lesson_03.html">Відкрити матеріали заняття&nbsp;→</a></article><article class="card pr"><div class="top"><span class="num">04</span><span class="kind">Практичне 1/2 · 2 год ауд. + 4 год СР</span></div>
+<h3>Розроблення специфікації вимог та UML-моделей</h3><h4>Аудиторна робота</h4><ul><li>Виділення акторів та формування варіантів використання</li><li>Опис функціональних і нефункціональних вимог до мініпроєкту</li></ul>
+<a class="btn" href="cleaned/lesson_04.html">Відкрити матеріали заняття&nbsp;→</a></article><article class="card pr"><div class="top"><span class="num">05</span><span class="kind">Практичне 1/3 · 2 год ауд. + 4 год СР</span></div>
+<h3>Проєктування архітектури та структури даних ІС. Модульний контроль ЗМ 1</h3><h4>Аудиторна робота</h4><ul><li>Вибір архітектурного стилю, діаграма компонентів</li><li>Діаграми класів та ER-модель даних</li><li>Діаграма послідовності для ключового сценарію</li></ul><h4>Самостійна робота</h4><ul><li>Доопрацювання архітектурного опису мініпроєкту</li><li>Підготовка до модульного контролю</li></ul>
+<a class="btn" href="cleaned/lesson_05.html">Відкрити матеріали заняття&nbsp;→</a></article></div></section><section><h2>Змістовний модуль 2 · Технології реалізації, тестування та супроводження ПЗ ІС</h2><div class="grid"><article class="card lec"><div class="top"><span class="num">06</span><span class="kind">Лекція 2/1 · 2 год ауд. + 4 год СР</span></div>
+<h3>Реалізація ПЗ, керування конфігурацією та безперервна інтеграція</h3><h4>Аудиторна робота</h4><ul><li>Стандарти кодування, рефакторинг, технічний борг</li><li>Git: Git Flow, trunk-based</li><li>Код-рев’ю, pull/merge requests</li><li>Залежності та віртуальні середовища</li><li>Конвеєр CI/CD, середовища розроблення, тестування й експлуатації</li></ul><h4>Самостійна робота</h4><ul><li>Pro Git: гілки та віддалені репозиторії</li><li>Чистий код і рефакторинг</li><li>Документація GitHub Actions / GitLab CI</li></ul>
+<a class="btn" href="cleaned/lesson_06.html">Відкрити матеріали заняття&nbsp;→</a></article><article class="card pr"><div class="top"><span class="num">07</span><span class="kind">Практичне 2/1 · 2 год ауд. + 4 год СР</span></div>
+<h3>Командна розробка в Git. Налаштування безперервної інтеграції</h3><h4>Аудиторна робота</h4><ul><li>Ініціалізація репозиторію, структура проєкту, .gitignore</li><li>Гілки, злиття, розв’язання конфліктів</li><li>Pull request і код-рев’ю</li><li>Простий CI-конвеєр (стиль коду та збирання)</li></ul><h4>Самостійна робота</h4><ul><li>Завершення налаштування репозиторію й CI</li><li>Підготовка до лекції 2/2</li></ul>
+<a class="btn" href="cleaned/lesson_07.html">Відкрити матеріали заняття&nbsp;→</a></article><article class="card lec"><div class="top"><span class="num">08</span><span class="kind">Лекція 2/2 · 2 год ауд. + 4 год СР</span></div>
+<h3>Тестування, забезпечення якості, безпека та супроводження ПЗ</h3><h4>Аудиторна робота</h4><ul><li>Рівні та види тестування, тест-дизайн, TDD, покриття коду</li><li>Статичний аналіз, метрики, управління дефектами</li><li>OWASP Top 10, DevSecOps, вразливості залежностей</li><li>Контейнеризація та розгортання</li><li>Документування, SemVer, супроводження</li></ul><h4>Самостійна робота</h4><ul><li>OWASP Top 10: огляд</li><li>Основи Docker: образ, контейнер, Dockerfile</li></ul>
+<a class="btn" href="cleaned/lesson_08.html">Відкрити матеріали заняття&nbsp;→</a></article><article class="card pr"><div class="top"><span class="num">09</span><span class="kind">Практичне 2/2 · 2 год ауд. + 4 год СР</span></div>
+<h3>Автоматизоване тестування та розгортання ІС. Модульний контроль ЗМ 2</h3><h4>Аудиторна робота</h4><ul><li>Модульні тести (pytest), покриття коду</li><li>Статичний аналіз і перевірка залежностей на вразливості</li><li>Контейнеризація мініпроєкту: Dockerfile, запуск</li></ul><h4>Самостійна робота</h4><ul><li>Пакет документації (README, SRS, UML, інструкція з розгортання)</li><li>Узагальнення матеріалу ЗМ 2</li></ul>
+<a class="btn" href="cleaned/lesson_09.html">Відкрити матеріали заняття&nbsp;→</a></article></div></section><section><h2>Семестровий контроль</h2><div class="grid"><article class="card exam"><div class="top"><span class="num">10</span><span class="kind">Залік · 2 год ауд. + 4 год СР</span></div>
+<h3>Залік за матеріалами ЗМ 1–2: захист мініпроєкту та тестування</h3><h4>Аудиторна робота</h4><ul><li>Захист мініпроєкту (15 балів)</li><li>Тестування / усна відповідь (15 балів)</li></ul>
+<a class="btn" href="cleaned/lesson_10.html">Відкрити матеріали заняття&nbsp;→</a></article></div></section>
+<section><h2>Оцінювання</h2>
+<table><thead><tr><th>Елемент</th><th>Модуль 1</th><th>Модуль 2</th><th>Залік</th><th>Разом</th></tr></thead><tbody>
+<tr><td>Робота на лекціях</td><td>5</td><td>5</td><td>–</td><td class="n">10</td></tr>
+<tr><td>Практичні заняття</td><td>30</td><td>30</td><td>–</td><td class="n">40</td></tr>
+<tr><td>Залік (захист мініпроєкту 15 + тестування 15)</td><td>–</td><td>–</td><td>30</td><td class="n">30</td></tr>
+<tr><td><b>Разом</b></td><td><b>35</b></td><td><b>35</b></td><td><b>30</b></td><td class="n">100</td></tr></tbody></table>
+<p class="note">Допуск до заліку: щонайменше 18 балів у кожному модулі та позитивна оцінка за мініпроєкт.</p></section></main>
+<footer>Джерело: робоча програма навчальної дисципліни (curriculum_tp_2026).</footer></body></html>
